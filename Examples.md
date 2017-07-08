@@ -37,7 +37,9 @@ COPY build/libs/*.jar /deployments/my_jar.jar
 ```
 
 3. Write a DockerBuildImage task. Put all tags in the array for the tags property of the createDockerImage task.
+```groovy
 task createDockerImage(type: DockerBuildImage) {
     inputDir = file('.')
-    tags = ['io.veti-test/voting-districts-test', 'io.veti-test2/vdt2']
+    tags = ['myrepo/myimagename', 'someotherrepo/someothername']
 }
+```
