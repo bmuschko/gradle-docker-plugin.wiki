@@ -1,3 +1,1 @@
-Welcome to the gradle-docker-plugin wiki!
-
-See the [examples](examples) page for basics on how to build Docker images and do various other Docker tasks with this plugin.
+Please refer to the [user guide](https://bmuschko.github.io/gradle-docker-plugin/).
